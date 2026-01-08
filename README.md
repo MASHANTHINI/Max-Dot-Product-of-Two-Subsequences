@@ -1,4 +1,4 @@
-```md
+
 # Maximum Dot Product of Two Subsequences
 
 ##  Problem Statement
